@@ -1,0 +1,6 @@
+{
+  "name": "Тричаклунський турнір: Викрадення драконячого яйця",
+  "description": "Повноцінна 3D-гра на магічній мітлі: облетіть арену Тричаклунського турніру, ухиляйтеся від дракона та викрадіть золоте яйце.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
